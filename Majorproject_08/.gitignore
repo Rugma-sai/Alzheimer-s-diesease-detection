@@ -1,0 +1,32 @@
+# ===============================
+# EEG Alzheimer’s Project GitIgnore
+# ===============================
+
+# Ignore large raw and processed data
+data/**
+Results/**
+models/**
+
+# Allow only small summary outputs
+!Results/preprocessed_2026/preprocessing_qc_report.csv
+!Results/deep_features_2026/subject_level_features.csv
+!models/vit_mae_final/mae_vit_encoder_pretrained.pth
+
+# Ignore all heavy model checkpoints
+models/vit_mae_final/*.pth
+!models/vit_mae_final/mae_vit_encoder_pretrained.pth
+
+# Ignore cache, notebooks temp, and system files
+__pycache__/
+*.pyc
+*.pkl
+*.log
+*.zip
+*.npy
+*.tar.gz
+*.csv~
+.DS_Store
+.ipynb_checkpoints/
+venv/
+.env/
+eegvit/__pycache__/
